@@ -41,7 +41,7 @@ We are allowed to make a PR when task is finished or if it is a big task we can 
 
 ## Packages
 
-When creating any package we use it all lower case with underscore as separator between words
+When creating any package we use it all lower case with no spaces between words
 
 ```kotlin
 utilites
